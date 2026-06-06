@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.pyc
+.env
+data/input/*.xlsx
+data/output/*.xlsx
+data/output/*.log
+.DS_Store

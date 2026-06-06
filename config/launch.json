@@ -1,0 +1,9 @@
+{
+    "path_input": "./data/input",
+    "file_name": "survey_data.xlsx",
+    "path_output": "./data/output",
+    "sheet_name": "Sheet1",
+    "text_column": "COMMENT",
+    "id_column": "ID",
+    "human_column": "CODED_HUMAN"
+}
